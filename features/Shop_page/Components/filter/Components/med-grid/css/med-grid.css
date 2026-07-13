@@ -1,0 +1,9 @@
+.med-type{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    
+}
+.type-grid {
+    list-style-type: none;
+}

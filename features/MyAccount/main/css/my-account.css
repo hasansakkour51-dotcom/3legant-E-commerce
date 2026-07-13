@@ -1,0 +1,75 @@
+.side-nav-content{
+    background-color: #F3F5F7;
+}
+.side-nav{
+    padding: 2.5rem 0.7rem;
+    background-color: #F3F5F7;
+    border-radius: 0.5rem;
+    -webkit-border-radius: 0.5rem;
+    -moz-border-radius: 0.5rem;
+    -ms-border-radius: 0.5rem;
+    -o-border-radius: 0.5rem;
+}
+.side-list{
+    list-style: none;
+
+}
+#my-account{
+    margin-top: 5rem;
+}
+#my-account h2:first-child{
+    color: #000000;
+    font: 500 54px/58px 'Poppins', sans-serif;
+    letter-spacing: -1px;
+
+}
+
+.name h3{
+    color: #000000;
+    font: 600 1.3rem/2rem 'Inter', sans-serif;
+    letter-spacing: -1px;
+}
+.side-list li{
+    width: 100%;
+    cursor: pointer;
+}
+.side-list li a{
+    display: block;
+    color: #6C7275;
+    font: 600 1rem/1.6rem 'Inter', sans-serif;
+    width: 100%;
+   
+}
+.side-list li:hover{
+    border-bottom: 2px solid #000000;
+}
+.accordion-collapse.collapse{
+    padding: 1.5rem;
+}
+.accordion-button.collapsed{
+    color: #141718;
+    font: 600 1rem/1.6rem 'Inter', sans-serif;
+}
+.accordion-body a{
+    display: block;
+    color: #6C7275;
+    font: 600 1rem/1.6rem 'Inter', sans-serif;
+    width: 100%;
+   
+}
+@media (max-width: 576px) {
+    .side-list{
+        display: none !important;
+    }
+}
+@media (max-width: 768px) {
+   #my-account .container .row.justify-content-start{
+    flex-direction: column;
+   }
+   #my-account .row.justify-content-start .col-7{
+    width: 100%;
+   }
+   #my-account .row.justify-content-start .col-3{
+    width: 100%;
+   }
+}

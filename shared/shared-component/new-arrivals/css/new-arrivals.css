@@ -1,0 +1,145 @@
+/* Swiper Slide */
+.swiper-slide-arrivals {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Product Card */
+.card-arrivals {
+  width: 95%;
+  position: relative;
+  overflow: hidden;
+  margin-inline-end: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-arrivals:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  -webkit-transform: translateY(-6px);
+  -moz-transform: translateY(-6px);
+  -ms-transform: translateY(-6px);
+  -o-transform: translateY(-6px);
+}
+
+/* Heading */
+.new-arrivals-heading-content h4 {
+  color: #141718;
+  font: 600 2.2rem/2.6rem 'Poppins', sans-serif;
+  margin-bottom: 1rem;
+}
+.new-arrivals-heading-content a {
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  color: #141718;
+  font: 500 1rem/1.6rem 'Inter', sans-serif;
+  transition: color 0.3s ease;
+}
+.new-arrivals-heading-content a:hover {
+  color: #6246E5;
+}
+
+/* Overlay */
+.card-arrivals .card-img-overlay {
+  margin: 1rem;
+  transform: translateY(-6rem);
+  transition: transform 0.6s ease;
+}
+.card-arrivals:hover .card-img-overlay {
+  transform: translateY(0);
+}
+
+/* Overlay Buttons */
+.card-arrivals .card-img-overlay a:first-child {
+  color: #141718;
+  font: 700 0.9rem/1.4rem 'Inter', sans-serif;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+.card-arrivals .card-img-overlay a:first-child:hover {
+  background-color: #f3f5f7;
+}
+
+.card-arrivals .card-img-overlay a:last-child {
+  color: #fff;
+  font: 700 0.9rem/1.4rem 'Inter', sans-serif;
+  background-color: #38CB89;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  transition: background-color 0.3s ease;
+}
+.card-arrivals .card-img-overlay a:last-child:hover {
+  background-color: #2fa36f;
+}
+
+/* Add Button */
+.add-btn {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3rem;
+  text-align: center;
+  transition: bottom 0.6s ease;
+}
+.card-arrivals:hover .add-btn {
+  bottom: 1rem;
+}
+.add-btn button {
+  background-color: #141718;
+  color: #fff;
+  font: 500 1rem/1.6rem 'Inter', sans-serif;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  transition: background-color 0.3s ease;
+}
+.add-btn button:hover {
+  background-color: #6246E5;
+}
+
+/* Price & Stars */
+.price a {
+  color: #141718;
+  font: 600 1rem/1.6rem 'Inter', sans-serif;
+}
+.price a s {
+  color: #6C7275;
+  font: 400 0.9rem/1.4rem 'Inter', sans-serif;
+}
+.stars i {
+  color: #f5a623;
+}
+
+/* More Products Button */
+.btn.btn-outline-dark {
+  border: 1px solid #141718;
+  color: #141718;
+  font: 500 1rem/1.6rem 'Inter', sans-serif;
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  transition: all 0.3s ease;
+}
+.btn.btn-outline-dark:hover {
+  background-color: #141718;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .swiper-slide-arrivals {
+    width: 100%;
+  }
+  .new-arrivals-heading-content h4 {
+    font: 600 1.6rem/2rem 'Poppins', sans-serif;
+    text-align: center;
+  }
+  .card-arrivals {
+    margin-inline-end: 0;
+    width: 100%;
+  }
+}

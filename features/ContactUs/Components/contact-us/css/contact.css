@@ -1,0 +1,81 @@
+/* Contact Section */
+.contact {
+    margin-block-end: 5rem;
+  }
+  
+  /* Cards */
+  .card-contact {
+    background-color: #f3f5f7;
+    padding: 2.5rem 1.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card-contact:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  }
+  .card-contact a {
+    color: #6c7275;
+    font: 700 1rem/1.4rem 'Inter', sans-serif;
+  }
+  .card-contact .grey {
+    color: #6c7275 !important;
+  }
+  .card-contact a:last-child {
+    color: #141718;
+    font: 600 1rem/1.5rem 'Inter', sans-serif;
+  }
+  
+  /* Form */
+  .form-contact label {
+    color: #6c7275;
+    font: 700 0.8rem/1rem 'Inter', sans-serif;
+    text-transform: uppercase;
+  }
+  .form-contact input {
+    padding: 0.8rem 1rem;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    font: 400 1rem/1.4rem 'Inter', sans-serif;
+    color: #141718;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  .form-contact input:focus {
+    border-color: #6246e5;
+    box-shadow: 0 0 0 3px rgba(98,70,229,0.2);
+    outline: none;
+  }
+  .message {
+    min-height: 140px;
+  }
+  
+  /* Button */
+  .form-contact button {
+    background-color: #141718;
+    color: #fff;
+    font: 600 1rem/1.5rem 'Inter', sans-serif;
+    border-radius: 6px;
+    padding: 0.8rem 1.2rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  .form-contact button:hover {
+    background-color: #6246e5;
+    transform: translateY(-2px);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .contact .row {
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .contact .row .col-4,
+    .contact .row .col-6 {
+      width: 100%;
+    }
+    .card-contact {
+      padding: 1.5rem;
+    }
+  }
+  

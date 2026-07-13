@@ -1,0 +1,9 @@
+.living-grid-parent{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    
+}
+.type-grid {
+    list-style-type: none;
+}

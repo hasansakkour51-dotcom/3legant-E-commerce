@@ -1,0 +1,84 @@
+/* Parent Grid */
+.col-type {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 1rem 0;
+  }
+  
+  /* Card */
+  .col-type .card-arrivals {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .col-type .card-arrivals:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  }
+  
+  /* Add Button */
+  .col-type .card-arrivals .add-btn {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -3rem;
+    width: 60%;
+    text-align: center;
+    transition: bottom 0.6s ease;
+  }
+  .col-type .card-arrivals:hover .add-btn {
+    bottom: 1.5rem;
+  }
+  .col-type .card-arrivals .add-btn button {
+    background-color: #141718;
+    color: #fff;
+    font: 500 1rem/1.6rem 'Inter', sans-serif;
+    border-radius: 6px;
+    padding: 0.6rem 1.2rem;
+    transition: background-color 0.3s ease;
+  }
+  .col-type .card-arrivals .add-btn button:hover {
+    background-color: #6246e5;
+  }
+  
+  /* Image Overlay */
+  .card-arrivals .card-img-overlay {
+    margin: 1rem;
+    transition: transform 0.3s ease;
+  }
+  .card-arrivals:hover .card-img-overlay {
+    transform: translateY(0);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .col-type {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .col-type .card-arrivals {
+      flex-direction: column;
+    }
+    .col-type .card-arrivals .add-btn {
+      width: 80%;
+      bottom: -3rem;
+    }
+    .col-type .card-arrivals:hover .add-btn {
+      bottom: 1rem;
+    }
+  }
+  @media (max-width: 576px) {
+    .col-type {
+      grid-template-columns: 1fr;
+    }
+    .col-type .card-arrivals .add-btn {
+      width: 90%;
+    }
+  }
+  

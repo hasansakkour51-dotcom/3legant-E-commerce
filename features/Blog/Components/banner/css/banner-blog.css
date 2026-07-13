@@ -1,0 +1,31 @@
+.bg-first{
+    background: url('../../../../../images/blog/Paste\ Image\ \(11\).png') no-repeat center/cover;
+  
+    /*animation: bg-change 20s linear infinite;
+    -webkit-animation: bg-change 20s linear infinite;*/
+  }
+  .bg-second{
+      background: url('../../../../../images/blog/Paste\ Image\ \(11\).png') no-repeat center/cover;
+  }
+  .bg-third{
+      background: url('../../../../../images/blog/Paste\ Image\ \(11\).png') no-repeat center/cover;
+  }
+  .hero-swiper{
+    max-height: 100vh;
+  }
+  
+  @media (max-width: 576px) {
+    
+    .hero-content h1{
+        font: 500 2.5rem/2.6rem 'Poppins', sans-serif;
+    }
+    .next,.prev{
+        display: none !important;
+    }
+    
+}
+@media (min-width: 1300px) {
+    .hero-swiper{
+        max-height: 100vh;
+      }
+  }

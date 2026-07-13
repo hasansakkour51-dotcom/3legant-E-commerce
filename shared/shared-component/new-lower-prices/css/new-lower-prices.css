@@ -1,0 +1,80 @@
+/* Content Box */
+.new-lower-prices-content {
+    background-color: #f3f5f7;
+    padding: 5rem 3rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  
+  /* Heading */
+  .new-lower-prices-content h2 {
+    color: #121212;
+    font: 600 2.4rem/2.8rem 'Poppins', sans-serif;
+    margin-bottom: 1rem;
+  }
+  
+  /* Sale Label */
+  .new-lower-prices-content a:first-child {
+    font: 700 1rem/1.6rem 'Inter', sans-serif;
+    color: #377dff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+  }
+  .new-lower-prices-content a:first-child:hover {
+    color: #6246e5;
+  }
+  
+  /* Paragraph */
+  .new-lower-prices-content p {
+    font: 400 1.1rem/1.8rem 'Inter', sans-serif;
+    color: #141718;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* CTA Link */
+  .new-lower-prices-content a:last-child {
+    font: 500 1rem/1.6rem 'Inter', sans-serif;
+    color: #141718;
+    border-bottom: 2px solid currentColor;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+  }
+  .new-lower-prices-content a:last-child:hover {
+    color: #6246e5;
+    border-color: #6246e5;
+  }
+  
+  /* Image */
+  .new-lower-prices-img img {
+    max-width: 100%;
+    border-radius: 0.75rem;
+    transition: transform 0.4s ease;
+  }
+ 
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .row {
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .new-lower-prices-content {
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    .new-lower-prices-content h2 {
+      font: 600 1.8rem/2.2rem 'Poppins', sans-serif;
+    }
+    .new-lower-prices-content a:last-child {
+      max-width: 100% !important;
+      justify-content: center;
+    }
+    .col-5,
+    .col-7 {
+      width: 100%;
+    }
+  }
+  

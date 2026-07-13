@@ -1,0 +1,18 @@
+.address-content p{
+    margin: 0;
+}
+.address-billing{
+    padding: 1rem 1rem;
+    border: 1px solid #6C7275;
+    border-radius: 10px;
+}
+.address-shipping{
+    padding: 1rem 1rem;
+    border: 1px solid #6C7275;
+    border-radius: 10px;
+}
+@media (max-width: 768px) {
+    .address-info{
+        flex-direction: column;
+    }
+}

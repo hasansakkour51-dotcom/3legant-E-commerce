@@ -1,0 +1,17 @@
+.caption p{
+    text-align: start;
+}
+.caption {
+   justify-content: space-between;
+   border-bottom: 2px solid #E8ECEF;
+}
+.item {
+    border-bottom: 2px solid #E8ECEF;
+    margin-block: 1rem;
+    padding-block: 1rem;
+}
+.orders-content h3{
+    color: #000000;
+    font: 600 1.3rem/2rem 'Inter', sans-serif;
+    letter-spacing: -1px;
+}

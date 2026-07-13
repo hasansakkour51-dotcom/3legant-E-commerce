@@ -1,0 +1,65 @@
+.filter-content-header h2 {
+    color: #121212;
+    font: 600 1.2rem/1.5rem 'Inter', sans-serif;
+}
+.filter-content-header button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.filter-content-body h2{
+    color: #121212;
+    font: 600 1rem/1.5rem 'Inter', sans-serif;
+}
+.filter-content-body a{
+    color: #807E7E;
+    font: 600 0.9rem/1.5rem 'Inter', sans-serif;
+}
+.filter-content-body-body label{
+    color: #807E7E;
+    font: 600 0.9rem/1.5rem 'Inter', sans-serif;
+}
+
+.filter-content-checkbox input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+}
+#small-grid,#medium-grid,#f-row,#f-col{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.add-btn{
+    inset-inline-start: 0;
+    inset-inline-end: 0;
+    inset-block-end: -3rem;
+}
+.card-arrivals:hover .add-btn{
+    inset-block-end: 5.5rem;
+    transition: all 1s ease;
+    -webkit-transition: all 1s ease;
+    -moz-transition: all 1s ease;
+    -ms-transition: all 1s ease;
+    -o-transition: all 1s ease;
+}
+.grid-type button{
+    background: transparent;
+    border: none;
+}
+@media (max-width: 768px) {
+    
+    #filter .row .col-9,
+    #filter .row .col-3{
+        flex-direction: column-reverse;
+        width: 50%;
+    }
+    #filter .row .col-9{
+        order: 1;
+        width: 100%;
+    }
+    #row-grid .card-img-overlay .col-3{
+        width: 70% ;
+    }
+   
+   
+}

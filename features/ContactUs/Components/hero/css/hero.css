@@ -1,0 +1,50 @@
+/* Hero Content */
+.hero-content {
+    padding: 4rem 0;
+  }
+  .hero-content h3 {
+    color: #141718;
+    font: 600 2.2rem/2.6rem 'Poppins', sans-serif;
+    margin-bottom: 1rem;
+  }
+  .hero-content p {
+    color: #605f5f;
+    font: 400 1rem/1.6rem 'Inter', sans-serif;
+    max-width: 700px;
+  }
+  .hero-content ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 0.8rem;
+  }
+  .hero-content ul li a {
+    color: #6c7275;
+    font: 500 0.9rem/1.4rem 'Inter', sans-serif;
+    transition: color 0.3s ease;
+  }
+  .hero-content ul li a:hover {
+    color: #6246e5;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-content {
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    .hero-content h3 {
+      font-size: 1.6rem;
+      line-height: 2rem;
+    }
+    .hero-content p {
+      font-size: 0.95rem;
+      line-height: 1.4rem;
+      max-width: 100%;
+    }
+    .hero-content ul {
+      justify-content: center;
+    }
+  }
+  

@@ -1,0 +1,31 @@
+.account-content h3{
+    color: #000000;
+    font: 600 1.2rem/2rem 'Inter', sans-serif;
+}
+.form-account label{
+    color: #777E90;
+    font: 700 0.8rem/0.8rem 'Inter', sans-serif;
+    text-transform: uppercase;
+}
+.form-account input{
+    padding: 0.5rem;
+    border: 1px solid #CBCBCB;
+    border-radius: 0.5rem;
+    -webkit-border-radius: 0.5rem;
+    -moz-border-radius: 0.5rem;
+    -ms-border-radius: 0.5rem;
+    -o-border-radius: 0.5rem;
+}
+.form-account input::placeholder{
+    color: #6C7275;
+    font: 400 1rem/1.7rem 'Inter', sans-serif;
+}
+.account-content p{
+    color: #6C7275;
+    font: 400 0.8rem/0.8rem 'Inter', sans-serif;
+    font-style: italic;
+}
+.account-content .btn.btn-dark{
+    color: #FFFFFF;
+    font: 500 1rem/1.8rem 'Inter', sans-serif;
+}

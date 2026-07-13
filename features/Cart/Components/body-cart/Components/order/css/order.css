@@ -1,0 +1,77 @@
+.card-order-complete p{
+    color: #777E90;
+    font: 500 1.8rem/2.1rem 'Poppins', sans-serif;
+}
+.card-order-complete h4{
+    color: #23262F;
+    font: 500 40px/44px 'Poppins' , sans-serif;
+}
+.order-list li {
+    color: #777E90;
+    font: 600 0.9rem/1.5rem 'Inter' , sans-serif;
+}
+.order-list li a{
+    color: #141718;
+    font: 500 0.9rem/1.5rem 'Inter', sans-serif;
+}
+.order-complete button.btn-dark{
+    border-radius: 80px;
+    -webkit-border-radius: 80px;
+    -moz-border-radius: 80px;
+    -ms-border-radius: 80px;
+    -o-border-radius: 80px;
+}
+.order-complete {
+    padding-block: 6rem;
+    box-shadow: 0px 32px 48px -48px #1212121A;
+    background-color: #FFFFFF;
+}
+@media (max-width: 768px) {
+    .order-complete .col-4{
+        width: 100%;
+    }
+    .card-order-complete h4{
+        color: #23262F;
+        font: 500 34px/38px 'Poppins' , sans-serif;
+    }
+    .card-order-complete .text-center{
+        width: 60%;
+    }
+    .card-order-complete .mx-auto{
+        margin-inline: 0rem !important;
+    }
+    .order-complete .col-6{
+        width: 100%;
+    }
+    .order-complete .col-9{
+        width: 100%;
+        
+    }
+    .order-list{
+        padding: 0rem;
+    }
+    .order-list li a{
+        color: #141718;
+    font: 600 0.9rem/1.5rem 'Inter', sans-serif;
+    }
+
+    .order-complete button.btn-dark{
+       width: 90%;
+        border-radius: 80px;
+        -webkit-border-radius: 80px;
+        -moz-border-radius: 80px;
+        -ms-border-radius: 80px;
+        -o-border-radius: 80px;
+}
+    .order-complete .col-9 ul li{
+      flex-direction: column;
+      text-align: start;
+      gap: 1rem !important;
+    }
+    .order-complete .col-9 ul li .ms-5{
+        margin-inline-start: 0rem !important;
+    }
+    .card-order-complete .text-center{
+        text-align: start !important;
+    }
+}
